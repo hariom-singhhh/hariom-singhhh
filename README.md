@@ -1,4 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Hariom Singh AI Engineer Banner"/>
+</p>
+
+
+
+
+
+
+
+
+
 
 <!--
 **hariom-singhhh/hariom-singhhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
