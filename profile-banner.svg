@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1400" height="440"
+     viewBox="0 0 1400 440">
+
+  <defs>
+    <!-- Background -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061225"/>
+      <stop offset="50%" stop-color="#0A192F"/>
+      <stop offset="100%" stop-color="#102D63"/>
+    </linearGradient>
+
+    <!-- Blue glow -->
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity=".65"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Text glow -->
+    <filter id="textGlow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Badge background -->
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102B4D"/>
+      <stop offset="100%" stop-color="#07172F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="440" fill="url(#bg)"/>
+
+  <!-- Glowing areas -->
+  <ellipse cx="250" cy="160" rx="300" ry="220" fill="url(#glow)"/>
+  <ellipse cx="1100" cy="300" rx="350" ry="250" fill="url(#glow)"/>
+
+  <!-- Decorative network lines -->
+  <g stroke="#168ACB" stroke-opacity=".25" fill="none">
+    <path d="M0 100 L120 150 L190 100"/>
+    <path d="M1200 80 L1290 120 L1400 90"/>
+    <path d="M0 380 L120 380 L180 320"/>
+    <path d="M1220 360 L1300 310 L1400 330"/>
+    <path d="M70 0 L70 110"/>
+    <path d="M1290 0 L1290 190"/>
+  </g>
+
+  <!-- Corner decorations -->
+  <g stroke="#38BDF8" stroke-width="2" fill="none">
+    <path d="M25 65 V25 H65"/>
+    <path d="M1335 25 H1375 V65"/>
+    <path d="M25 375 V415 H65"/>
+    <path d="M1335 415 H1375 V375"/>
+  </g>
+
+  <!-- Particles -->
+  <g fill="#38BDF8">
+    <circle cx="70" cy="56" r="3"/>
+    <circle cx="190" cy="150" r="4"/>
+    <circle cx="300" cy="95" r="2"/>
+    <circle cx="1100" cy="100" r="3"/>
+    <circle cx="1230" cy="160" r="4"/>
+    <circle cx="1330" cy="100" r="3"/>
+    <circle cx="118" cy="265" r="2"/>
+    <circle cx="1290" cy="295" r="2"/>
+  </g>
+
+  <!-- Profession -->
+  <text x="700" y="92"
+        text-anchor="middle"
+        font-family="Arial"
+        font-size="13"
+        letter-spacing="13"
+        fill="#38BDF8">
+    AI · MACHINE LEARNING · ENGINEERING
+  </text>
+
+  <!-- Name -->
+  <text x="700" y="164"
+        text-anchor="middle"
+        font-family="Arial"
+        font-size="55"
+        font-weight="bold"
+        fill="#FFFFFF"
+        filter="url(#textGlow)">
+    HARIOM SINGH
+  </text>
+
+  <!-- Subtitle -->
+  <text x="700" y="225"
+        text-anchor="middle"
+        font-family="Arial"
+        font-size="19"
+        fill="#A5B8D0">
+    Generative AI · Applied Research · Production Systems
+  </text>
+
+  <!-- First row badges -->
+  <g font-family="Arial" font-size="13" font-weight="bold">
+
+    <rect x="330" y="251" width="145" height="34"
+          rx="17" fill="url(#badge)" stroke="#38BDF8"/>
+    <circle cx="348" cy="268" r="3" fill="#38BDF8"/>
+    <text x="402" y="273" fill="#E2F2FF" text-anchor="middle">LLM Engineering</text>
+
+    <rect x="485" y="251" width="120" height="34"
+          rx="17" fill="url(#badge)" stroke="#38BDF8"/>
+    <circle cx="502" cy="268" r="3" fill="#38BDF8"/>
+    <text x="548" y="273" fill="#E2F2FF" text-anchor="middle">RAG Systems</text>
+
+    <rect x="615" y="251" width="115" height="34"
+          rx="17" fill="url(#badge)" stroke="#38BDF8"/>
+    <circle cx="632" cy="268" r="3" fill="#38BDF8"/>
+    <text x="679" y="273" fill="#E2F2FF" text-anchor="middle">Agentic AI</text>
+
+    <rect x="740" y="251" width="140" height="34"
+          rx="17" fill="url(#badge)" stroke="#38BDF8"/>
+    <circle cx="757" cy="268" r="3" fill="#38BDF8"/>
+    <text x="814" y="273" fill="#E2F2FF" text-anchor="middle">Computer Vision</text>
+
+    <rect x="890" y="251" width="115" height="34"
+          rx="17" fill="url(#badge)" stroke="#38BDF8"/>
+    <circle cx="907" cy="268" r="3" fill="#38BDF8"/>
+    <text x="952" y="273" fill="#E2F2FF" text-anchor="middle">Multimodal</text>
+
+  </g>
+
+  <!-- Second row badges -->
+  <g font-family="Arial" font-size="13" font-weight="bold">
+
+    <rect x="377" y="293" width="120" height="33"
+          rx="16" fill="url(#badge)" stroke="#2563EB"/>
+    <circle cx="394" cy="309" r="3" fill="#2563EB"/>
+    <text x="442" y="314" fill="#DCEAFF" text-anchor="middle">Fine-Tuning</text>
+
+    <rect x="507" y="293" width="110" height="33"
+          rx="16" fill="url(#badge)" stroke="#2563EB"/>
+    <circle cx="524" cy="309" r="3" fill="#2563EB"/>
+    <text x="570" y="314" fill="#DCEAFF" text-anchor="middle">AI Research</text>
+
+    <rect x="627" y="293" width="80" height="33"
+          rx="16" fill="url(#badge)" stroke="#2563EB"/>
+    <circle cx="644" cy="309" r="3" fill="#2563EB"/>
+    <text x="670" y="314" fill="#DCEAFF" text-anchor="middle">MLOps</text>
+
+    <rect x="717" y="293" width="120" height="33"
+          rx="16" fill="url(#badge)" stroke="#2563EB"/>
+    <circle cx="734" cy="309" r="3" fill="#2563EB"/>
+    <text x="780" y="314" fill="#DCEAFF" text-anchor="middle">AI Platform</text>
+
+    <rect x="847" y="293" width="175" height="33"
+          rx="16" fill="url(#badge)" stroke="#2563EB"/>
+    <circle cx="864" cy="309" r="3" fill="#2563EB"/>
+    <text x="940" y="314" fill="#DCEAFF" text-anchor="middle">Applied Scientist · NLP</text>
+
+  </g>
+
+  <!-- Availability badge -->
+  <rect x="496" y="344" width="408" height="35"
+        rx="18" fill="#102D4A"
+        stroke="#38BDF8" stroke-width="1"/>
+
+  <text x="700" y="367"
+        text-anchor="middle"
+        font-family="Arial"
+        font-size="13"
+        font-weight="bold"
+        fill="#DCEEFF">
+    Available Jan–Jun 2027 · Final-Year AI Internship · India
+  </text>
+
+  <!-- Bottom border -->
+  <path d="M0 438 H1400" stroke="#38BDF8" stroke-opacity=".4"/>
+
+</svg>
