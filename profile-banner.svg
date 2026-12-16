@@ -252,7 +252,7 @@
         <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="2.8s" begin="2.6s" repeatCount="indefinite"/>
       </rect>
       <circle cx="727" cy="307" r="3.2" fill="#2563EB"/>
-      <text x="740" y="311" fill="#CFE4FF">Transformers/text>
+      <text x="740" y="311" fill="#CFE4FF">Transformers</text>
     </g>
     <g opacity="0" filter="url(#glowSm)">
       <animate attributeName="opacity" values="0;1" dur="0.6s" begin="2.35s" fill="freeze"/>
