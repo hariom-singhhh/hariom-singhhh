@@ -205,11 +205,11 @@
     </g>
     <g opacity="0" filter="url(#glowSm)">
       <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.45s" fill="freeze"/>
-      <rect x="718" y="252" width="175" height="30" rx="15" fill="#0A1A38" stroke="#38BDF8" stroke-width="1.1">
+      <rect x="718" y="252" width="138" height="30" rx="15" fill="#0A1A38" stroke="#38BDF8" stroke-width="1.1">
         <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="2.8s" begin="1.6s" repeatCount="indefinite"/>
       </rect>
       <circle cx="735" cy="267" r="3.2" fill="#38BDF8"/>
-      <text x="748" y="271" fill="#E0F2FE">Prompt Engineering</text>
+      <text x="748" y="271" fill="#E0F2FE">Model Evaluation</text>
     </g>
     <g opacity="0" filter="url(#glowSm)">
       <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.6s" fill="freeze"/>
@@ -231,35 +231,20 @@
       <text x="408" y="311" fill="#CFE4FF">Fine-Tuning</text>
     </g>
     <g opacity="0" filter="url(#glowSm)">
-  <animate attributeName="opacity" values="0;1"
-           dur="0.6s" begin="1.9s" fill="freeze"/>
-
-  <rect x="506" y="292" width="132" height="30"
-        rx="15" fill="#0A1A38"
-        stroke="#2563EB" stroke-width="1.1">
-
-    <animate attributeName="stroke-opacity"
-             values="0.35;1;0.35"
-             dur="2.8s" begin="2.2s"
-             repeatCount="indefinite"/>
-  </rect>
-
-  <circle cx="523" cy="307" r="3.2" fill="#2563EB"/>
-
-  <text x="536" y="311"
-        fill="#CFE4FF"
-        font-size="12"
-        font-family="Arial">
-    Transformers
-  </text>
-</g>
+      <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.9s" fill="freeze"/>
+      <rect x="506" y="292" width="104" height="30" rx="15" fill="#0A1A38" stroke="#2563EB" stroke-width="1.1">
+        <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="2.8s" begin="2.2s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="523" cy="307" r="3.2" fill="#2563EB"/>
+      <text x="536" y="311" fill="#CFE4FF">AI Research</text>
+    </g>
     <g opacity="0" filter="url(#glowSm)">
       <animate attributeName="opacity" values="0;1" dur="0.6s" begin="2.05s" fill="freeze"/>
-      <rect x="620" y="222" width="70" height="30" rx="15" fill="#0A1A38" stroke="#2563EB" stroke-width="1.1">
+      <rect x="620" y="292" width="80" height="30" rx="15" fill="#0A1A38" stroke="#2563EB" stroke-width="1.1">
         <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="2.8s" begin="2.4s" repeatCount="indefinite"/>
       </rect>
       <circle cx="637" cy="307" r="3.2" fill="#2563EB"/>
-      <text x="650" y="311" fill="#CFE4FF">Apis</text>
+      <text x="650" y="311" fill="#CFE4FF">Apis </text>
     </g>
     <g opacity="0" filter="url(#glowSm)">
       <animate attributeName="opacity" values="0;1" dur="0.6s" begin="2.2s" fill="freeze"/>
@@ -267,44 +252,30 @@
         <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="2.8s" begin="2.6s" repeatCount="indefinite"/>
       </rect>
       <circle cx="727" cy="307" r="3.2" fill="#2563EB"/>
-      <text x="740" y="311" fill="#CFE4FF">AI Platform</text>
+      <text x="740" y="311" fill="#CFE4FF">Transformers/text>
     </g>
     <g opacity="0" filter="url(#glowSm)">
       <animate attributeName="opacity" values="0;1" dur="0.6s" begin="2.35s" fill="freeze"/>
-      <rect x="840" y="292" width="122" height="30" rx="15" fill="#0A1A38" stroke="#2563EB" stroke-width="1.1">
+      <rect x="840" y="292" width="182" height="30" rx="15" fill="#0A1A38" stroke="#2563EB" stroke-width="1.1">
         <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="2.8s" begin="2.8s" repeatCount="indefinite"/>
       </rect>
       <circle cx="857" cy="307" r="3.2" fill="#2563EB"/>
-      <text x="870" y="311" fill="#CFE4FF">Applied &#8226; NLP</text>
+      <text x="870" y="311" fill="#CFE4FF">Problem Solving &#8226; DSA</text>
     </g>
   </g>
 
- <g opacity="0">
+  <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="0.8s" begin="2.5s" fill="freeze"/>
-
-    <rect x="497" y="344" width="406" height="34" rx="17"
-          fill="#0B2246" stroke="#38BDF8" stroke-width="1">
-      <animate attributeName="stroke-opacity"
-               values="0.4;1;0.4" dur="3s"
-               begin="2.5s" repeatCount="indefinite"/>
+    <rect x="497" y="344" width="406" height="34" rx="17" fill="#0B2246" stroke="#38BDF8" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" begin="2.5s" repeatCount="indefinite"/>
     </rect>
-
-    <circle cx="520" cy="361" r="4" fill="#22D3A6">
-      <animate attributeName="opacity"
-               values="1;0.25;1" dur="1.6s"
-               begin="2.5s" repeatCount="indefinite"/>
+    <circle cx="524" cy="361" r="4.5" fill="#22D3A6">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="2.5s" repeatCount="indefinite"/>
     </circle>
-
-    <text x="700" y="366"
-          text-anchor="middle"
-          font-family="'Segoe UI',Helvetica,Arial,sans-serif"
-          font-size="13"
-          font-weight="500"
-          fill="#BFE3FF"
-          letter-spacing="0">
-      Available Jan&#8211;Jun 2027 &#183; Final-Year AI Internship &#183; India
+    <text x="700" y="366" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#BFE3FF" letter-spacing="0.4">
+      Available Jan&#8211;Jun 2027 &#183; Final-Year AI Internship &#183; Bengaluru/ India
     </text>
-</g>
+  </g>
 
   <line x1="0" y1="438" x2="1400" y2="438" stroke="#1E3A8A" stroke-width="1.5" opacity="0.6"/>
 
