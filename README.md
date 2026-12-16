@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./profile-banner.svg" width="100%" alt="Hariom Singh AI Engineer Banner"/>
+  <img src="./profile-banner.svg" width="100%" alt="AI Engineer Banner"/>
 </p>
-
-
 
 
 
